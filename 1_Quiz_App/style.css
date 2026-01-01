@@ -1,0 +1,141 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body{
+  background-color: rgba(85, 156, 238, 0.705);
+  font-family: sans-serif;
+  
+}
+
+.container{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.main-box{
+    width: 60%;
+    /* height: 700px; */
+    background-color: white;
+    height: max-content;
+    border-radius: 1.5rem;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;;
+    /* text-align: center; */
+}
+
+.header{
+  text-align: center;
+  color: rgb(48, 47, 47);
+  font-size: 1.5rem;
+}
+
+
+/* .header::after{
+  text-align: center;
+  color: rgb(48, 47, 47);
+  font-size: 1.5rem;
+} */
+
+
+
+
+.line{
+  height: 0.3rem;
+  width: 49%;
+  background-color: rgba(85, 156, 238, 0.705);
+  text-align: center;
+   margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 3rem;
+
+  
+}
+
+
+.generate-btn button{
+  margin-left: 5rem;
+  text-align: center;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.7rem;
+  font-size: 1rem;
+  border-radius: 25px;
+  font-weight: 600;
+  padding-left: 0.7rem;
+  background: linear-gradient(
+    to right,
+    #1D2671,
+    #C33764,
+    #1D2671
+  );
+  background-size: 200% 100%;
+  background-position: left center;
+
+  transition: background-position 0.4s ease;
+  color: white;
+  margin-bottom: 2rem;
+
+}
+#generate:hover{
+    background-position: right center;
+
+}
+
+
+
+.generate-btn svg{
+  height: 20px;
+  width: 20px;
+  margin-right: 0.5rem;
+  color: white;
+}
+
+
+.palette-box{
+
+  height: 400px;
+  display: flex;
+  
+  display: flex;
+  justify-content: space-around;
+  
+
+
+}
+
+
+.color-box {
+  height: 150px;
+  width: 150px;
+  border-radius: 25px;
+  background: linear-gradient(
+    to bottom,
+    #2b1717 0%,
+    #2b1717 70%,
+    transparent 70%,
+    transparent 100%
+  );
+  border: 1px solid black;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 10px;
+}
+
+.color-text {
+  display: flex;
+  
+  gap: 6px;
+}
+
+
+
